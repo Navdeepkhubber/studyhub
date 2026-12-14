@@ -193,7 +193,7 @@
   },
   {
    "slug": "find-all-numbers-disappeared-in-an-array",
-   "title": "Find All Numbers Disappeared in An Array",
+   "title": "Find All Numbers Disappeared in an Array",
    "pattern": "Arrays & Hashing",
    "difficulty": "Easy",
    "video": "8i-f24YFWC4",
@@ -319,7 +319,7 @@
   },
   {
    "slug": "best-time-to-buy-and-sell-stock-ii",
-   "title": "Best Time to Buy And Sell Stock II",
+   "title": "Best Time to Buy and Sell Stock II",
    "pattern": "Arrays & Hashing",
    "difficulty": "Medium",
    "video": "3SJ3pUkPQMc",
@@ -346,7 +346,7 @@
   },
   {
    "slug": "minimum-number-of-swaps-to-make-the-string-balanced",
-   "title": "Minimum Number of Swaps to Make The String Balanced",
+   "title": "Minimum Number of Swaps to Make the String Balanced",
    "pattern": "Arrays & Hashing",
    "difficulty": "Medium",
    "video": "3YDBT9ZrfaU",
@@ -364,7 +364,7 @@
   },
   {
    "slug": "maximum-product-of-the-length-of-two-palindromic-subsequences",
-   "title": "Maximum Product of The Length of Two Palindromic Subsequences",
+   "title": "Maximum Product of the Length of Two Palindromic Subsequences",
    "pattern": "Arrays & Hashing",
    "difficulty": "Medium",
    "video": "aoHbYlO8vDg",
@@ -391,7 +391,7 @@
   },
   {
    "slug": "find-the-index-of-the-first-occurrence-in-a-string",
-   "title": "Find The Index of The First Occurrence in a String",
+   "title": "Find the Index of the First Occurrence in a String",
    "pattern": "Arrays & Hashing",
    "difficulty": "Easy",
    "video": "JoF0Z7nVSrA",
@@ -490,7 +490,7 @@
   },
   {
    "slug": "sign-of-the-product-of-an-array",
-   "title": "Sign of An Array",
+   "title": "Sign of the Product of an Array",
    "pattern": "Arrays & Hashing",
    "difficulty": "Easy",
    "video": "ILDLM86jNow",
@@ -589,7 +589,7 @@
   },
   {
    "slug": "minimum-difference-between-highest-and-lowest-of-k-scores",
-   "title": "Minimum Difference Between Highest And Lowest of K Scores",
+   "title": "Minimum Difference Between Highest and Lowest of K Scores",
    "pattern": "Two Pointers",
    "difficulty": "Easy",
    "video": "JU5XdBZZtlk",
@@ -688,7 +688,7 @@
   },
   {
    "slug": "number-of-subsequences-that-satisfy-the-given-sum-condition",
-   "title": "Number of Subsequences That Satisfy The Given Sum Condition",
+   "title": "Number of Subsequences That Satisfy the Given Sum Condition",
    "pattern": "Two Pointers",
    "difficulty": "Medium",
    "video": "xCsIkPLS4Ls",
@@ -733,7 +733,7 @@
   },
   {
    "slug": "best-time-to-buy-and-sell-stock",
-   "title": "Best Time to Buy And Sell Stock",
+   "title": "Best Time to Buy and Sell Stock",
    "pattern": "Sliding Window",
    "difficulty": "Easy",
    "video": "1pkOgXD63yU",
@@ -778,7 +778,7 @@
   },
   {
    "slug": "permutation-in-string",
-   "title": "Permutation In String",
+   "title": "Permutation in String",
    "pattern": "Sliding Window",
    "difficulty": "Medium",
    "video": "UbyhOgBN834",
@@ -787,7 +787,7 @@
   },
   {
    "slug": "frequency-of-the-most-frequent-element",
-   "title": "Frequency of The Most Frequent Element",
+   "title": "Frequency of the Most Frequent Element",
    "pattern": "Sliding Window",
    "difficulty": "Medium",
    "video": "vgBrQ0NM5vE",
@@ -796,7 +796,7 @@
   },
   {
    "slug": "fruit-into-baskets",
-   "title": "Fruits into Basket",
+   "title": "Fruit into Basket",
    "pattern": "Sliding Window",
    "difficulty": "Medium",
    "video": "yYtaV0G3mWQ",
@@ -814,7 +814,7 @@
   },
   {
    "slug": "minimum-number-of-flips-to-make-the-binary-string-alternating",
-   "title": "Minimum Number of Flips to Make The Binary String Alternating",
+   "title": "Minimum Number of Flips to Make the Binary String Alternating",
    "pattern": "Sliding Window",
    "difficulty": "Medium",
    "video": "MOeuK6gaC2A",
@@ -1003,7 +1003,7 @@
   },
   {
    "slug": "remove-all-adjacent-duplicates-in-string-ii",
-   "title": "Remove All Adjacent Duplicates In String II",
+   "title": "Remove All Adjacent Duplicates in String II",
    "pattern": "Stack",
    "difficulty": "Medium",
    "video": "w6LcypDgC4w",
@@ -1030,7 +1030,7 @@
   },
   {
    "slug": "largest-rectangle-in-histogram",
-   "title": "Largest Rectangle In Histogram",
+   "title": "Largest Rectangle in Histogram",
    "pattern": "Stack",
    "difficulty": "Hard",
    "video": "zx5Sw9130L0",
@@ -1057,7 +1057,7 @@
   },
   {
    "slug": "guess-number-higher-or-lower",
-   "title": "Guess Number Higher Or Lower",
+   "title": "Guess Number Higher or Lower",
    "pattern": "Binary Search",
    "difficulty": "Easy",
    "video": "xW4QsTtaCa4",
@@ -1093,7 +1093,7 @@
   },
   {
    "slug": "sqrtx",
-   "title": "Sqrt(x) ",
+   "title": "Sqrt(x)",
    "pattern": "Binary Search",
    "difficulty": "Easy",
    "video": "zdMhGxRWutQ",
@@ -1111,7 +1111,7 @@
   },
   {
    "slug": "capacity-to-ship-packages-within-d-days",
-   "title": "Capacity to Ship Packages",
+   "title": "Capacity to Ship Packages Within D Days",
    "pattern": "Binary Search",
    "difficulty": "Medium",
    "video": "ER_oLmdc-nw",
@@ -1165,7 +1165,7 @@
   },
   {
    "slug": "find-minimum-in-rotated-sorted-array",
-   "title": "Find Minimum In Rotated Sorted Array",
+   "title": "Find Minimum in Rotated Sorted Array",
    "pattern": "Binary Search",
    "difficulty": "Medium",
    "video": "nIVW4P8b1VA",
@@ -1174,7 +1174,7 @@
   },
   {
    "slug": "search-in-rotated-sorted-array",
-   "title": "Search In Rotated Sorted Array",
+   "title": "Search in Rotated Sorted Array",
    "pattern": "Binary Search",
    "difficulty": "Medium",
    "video": "U8XENwh8Oy8",
@@ -1183,7 +1183,7 @@
   },
   {
    "slug": "search-in-rotated-sorted-array-ii",
-   "title": "Search In Rotated Sorted Array II",
+   "title": "Search in Rotated Sorted Array II",
    "pattern": "Binary Search",
    "difficulty": "Medium",
    "video": "oUnF7o88_Xc",
@@ -1201,7 +1201,7 @@
   },
   {
    "slug": "find-first-and-last-position-of-element-in-sorted-array",
-   "title": "Find First And Last Position of Element In Sorted Array",
+   "title": "Find First and Last Position of Element in Sorted Array",
    "pattern": "Binary Search",
    "difficulty": "Medium",
    "video": "4sQL7R5ySUU",
@@ -1219,7 +1219,7 @@
   },
   {
    "slug": "populating-next-right-pointers-in-each-node",
-   "title": "Populating Next Right Pointers In Each Node",
+   "title": "Populating Next Right Pointers in Each Node",
    "pattern": "Binary Search",
    "difficulty": "Medium",
    "video": "U4hFQCa1Cq0",
@@ -1327,7 +1327,7 @@
   },
   {
    "slug": "maximum-twin-sum-of-a-linked-list",
-   "title": "Maximum Twin Sum Of A Linked List",
+   "title": "Maximum Twin Sum of a Linked List",
    "pattern": "Linked List",
    "difficulty": "Medium",
    "video": "doj95MelfSA",
@@ -1408,7 +1408,7 @@
   },
   {
    "slug": "find-the-duplicate-number",
-   "title": "Find The Duplicate Number",
+   "title": "Find the Duplicate Number",
    "pattern": "Linked List",
    "difficulty": "Medium",
    "video": "wjYnzkAhcNk",
@@ -1417,7 +1417,7 @@
   },
   {
    "slug": "swap-nodes-in-pairs",
-   "title": "Swap Nodes In Pairs",
+   "title": "Swap Nodes in Pairs",
    "pattern": "Linked List",
    "difficulty": "Medium",
    "video": "o811TZLAWOo",
@@ -1507,7 +1507,7 @@
   },
   {
    "slug": "reverse-nodes-in-k-group",
-   "title": "Reverse Nodes In K Group",
+   "title": "Reverse Nodes in K Group",
    "pattern": "Linked List",
    "difficulty": "Hard",
    "video": "1UOPsfP85V4",
@@ -1687,7 +1687,7 @@
   },
   {
    "slug": "symmetric-tree",
-   "title": "Symmetric Tree ",
+   "title": "Symmetric Tree",
    "pattern": "Trees",
    "difficulty": "Easy",
    "video": "Mao9uzxwvmc",
@@ -1750,7 +1750,7 @@
   },
   {
    "slug": "maximum-width-of-binary-tree",
-   "title": "Maximum Width of Binary Tree ",
+   "title": "Maximum Width of Binary Tree",
    "pattern": "Trees",
    "difficulty": "Medium",
    "video": "FPzLE2L7uHs",
@@ -1759,7 +1759,7 @@
   },
   {
    "slug": "time-needed-to-inform-all-employees",
-   "title": "Time Needed to Inform All Employees ",
+   "title": "Time Needed to Inform All Employees",
    "pattern": "Trees",
    "difficulty": "Medium",
    "video": "zdBYi0p4L5Q",
@@ -1768,7 +1768,7 @@
   },
   {
    "slug": "count-good-nodes-in-binary-tree",
-   "title": "Count Good Nodes In Binary Tree",
+   "title": "Count Good Nodes in Binary Tree",
    "pattern": "Trees",
    "difficulty": "Medium",
    "video": "7cp5imvDzl4",
@@ -1786,7 +1786,7 @@
   },
   {
    "slug": "kth-smallest-element-in-a-bst",
-   "title": "Kth Smallest Element In a Bst",
+   "title": "Kth Smallest Element in a BST",
    "pattern": "Trees",
    "difficulty": "Medium",
    "video": "5LUXSvjmGCw",
@@ -1795,7 +1795,7 @@
   },
   {
    "slug": "construct-binary-tree-from-preorder-and-inorder-traversal",
-   "title": "Construct Binary Tree From Preorder And Inorder Traversal",
+   "title": "Construct Binary Tree from Preorder and Inorder Traversal",
    "pattern": "Trees",
    "difficulty": "Medium",
    "video": "ihj4IQGZ2zc",
@@ -1894,7 +1894,7 @@
   },
   {
    "slug": "convert-bst-to-greater-tree",
-   "title": "Convert Bst to Greater Tree",
+   "title": "Convert BST to Greater Tree",
    "pattern": "Trees",
    "difficulty": "Medium",
    "video": "7vVEJwVvAlI",
@@ -1912,7 +1912,7 @@
   },
   {
    "slug": "serialize-and-deserialize-binary-tree",
-   "title": "Serialize And Deserialize Binary Tree",
+   "title": "Serialize and Deserialize Binary Tree",
    "pattern": "Trees",
    "difficulty": "Hard",
    "video": "u4JAi2JJhI8",
@@ -1930,7 +1930,7 @@
   },
   {
    "slug": "design-add-and-search-words-data-structure",
-   "title": "Design Add And Search Words Data Structure",
+   "title": "Design Add and Search Words Data Structure",
    "pattern": "Tries",
    "difficulty": "Medium",
    "video": "BTf05gs_8iU",
@@ -1957,7 +1957,7 @@
   },
   {
    "slug": "kth-largest-element-in-a-stream",
-   "title": "Kth Largest Element In a Stream",
+   "title": "Kth Largest Element in a Stream",
    "pattern": "Heap / Priority Queue",
    "difficulty": "Easy",
    "video": "hOjcdrqMoQ8",
@@ -1984,7 +1984,7 @@
   },
   {
    "slug": "kth-largest-element-in-an-array",
-   "title": "Kth Largest Element In An Array",
+   "title": "Kth Largest Element in an Array",
    "pattern": "Heap / Priority Queue",
    "difficulty": "Medium",
    "video": "XEmy13g1Qxc",
@@ -2029,7 +2029,7 @@
   },
   {
    "slug": "single-threaded-cpu",
-   "title": "Single Threaded Cpu",
+   "title": "Single Threaded CPU",
    "pattern": "Heap / Priority Queue",
    "difficulty": "Medium",
    "video": "RR1n-d4oYqE",
@@ -2056,7 +2056,7 @@
   },
   {
    "slug": "find-the-kth-largest-integer-in-the-array",
-   "title": "Find The Kth Largest Integer In The Array",
+   "title": "Find the Kth Largest Integer in the Array",
    "pattern": "Heap / Priority Queue",
    "difficulty": "Medium",
    "video": "lRCaNiqO3xI",
@@ -2290,7 +2290,7 @@
   },
   {
    "slug": "verifying-an-alien-dictionary",
-   "title": "Verifying An Alien Dictionary",
+   "title": "Verifying an Alien Dictionary",
    "pattern": "Graphs",
    "difficulty": "Easy",
    "video": "OVgPAJIyX6o",
@@ -2353,7 +2353,7 @@
   },
   {
    "slug": "reorder-routes-to-make-all-paths-lead-to-the-city-zero",
-   "title": "Reorder Routes to Make All Paths Lead to The City Zero",
+   "title": "Reorder Routes to Make All Paths Lead to the City Zero",
    "pattern": "Graphs",
    "difficulty": "Medium",
    "video": "m17yOR5_PpI",
@@ -2371,7 +2371,7 @@
   },
   {
    "slug": "walls-and-gates",
-   "title": "Walls And Gates",
+   "title": "Walls and Gates",
    "pattern": "Graphs",
    "difficulty": "Medium",
    "video": "e69C6xhiSQE",
@@ -2380,7 +2380,7 @@
   },
   {
    "slug": "snakes-and-ladders",
-   "title": "Snakes And Ladders",
+   "title": "Snakes and Ladders",
    "pattern": "Graphs",
    "difficulty": "Medium",
    "video": "6lH4nO3JfLk",
@@ -2389,7 +2389,7 @@
   },
   {
    "slug": "open-the-lock",
-   "title": "Open The Lock",
+   "title": "Open the Lock",
    "pattern": "Graphs",
    "difficulty": "Medium",
    "video": "Pzg3bCDY87w",
@@ -2470,7 +2470,7 @@
   },
   {
    "slug": "number-of-connected-components-in-an-undirected-graph",
-   "title": "Number of Connected Components In An Undirected Graph",
+   "title": "Number of Connected Components in an Undirected Graph",
    "pattern": "Graphs",
    "difficulty": "Medium",
    "video": "8f1XPm4WOUc",
@@ -2668,7 +2668,7 @@
   },
   {
    "slug": "swim-in-rising-water",
-   "title": "Swim In Rising Water",
+   "title": "Swim in Rising Water",
    "pattern": "Advanced Graphs",
    "difficulty": "Hard",
    "video": "amvrKlMLuGY",
@@ -2839,7 +2839,7 @@
   },
   {
    "slug": "delete-and-earn",
-   "title": "Delete And Earn",
+   "title": "Delete and Earn",
    "pattern": "1-D Dynamic Programming",
    "difficulty": "Medium",
    "video": "7FCemBxvGw0",
@@ -2875,7 +2875,7 @@
   },
   {
    "slug": "check-if-there-is-a-valid-partition-for-the-array",
-   "title": "Check if There is a Valid Partition For The Array",
+   "title": "Check if There is a Valid Partition For the Array",
    "pattern": "1-D Dynamic Programming",
    "difficulty": "Medium",
    "video": "OxXPiwWFdTI",
@@ -3073,7 +3073,7 @@
   },
   {
    "slug": "best-time-to-buy-and-sell-stock-with-cooldown",
-   "title": "Best Time to Buy And Sell Stock With Cooldown",
+   "title": "Best Time to Buy and Sell Stock with Cooldown",
    "pattern": "2-D Dynamic Programming",
    "difficulty": "Medium",
    "video": "I7j0F7AHpb8",
@@ -3127,7 +3127,7 @@
   },
   {
    "slug": "longest-increasing-path-in-a-matrix",
-   "title": "Longest Increasing Path In a Matrix",
+   "title": "Longest Increasing Path in a Matrix",
    "pattern": "2-D Dynamic Programming",
    "difficulty": "Hard",
    "video": "wCc_nd-GiEc",
@@ -3298,7 +3298,7 @@
   },
   {
    "slug": "longest-turbulent-subarray",
-   "title": "Longest Turbulent Array",
+   "title": "Longest Turbulent Subarray",
    "pattern": "Greedy",
    "difficulty": "Medium",
    "video": "V_iHUhR8Dek",
@@ -3586,7 +3586,7 @@
   },
   {
    "slug": "spiral-matrix-ii",
-   "title": "Spiral Matrix II ",
+   "title": "Spiral Matrix II",
    "pattern": "Math & Geometry",
    "difficulty": "Medium",
    "video": "RvLrWFBJ9fM",
@@ -3694,7 +3694,7 @@
   },
   {
    "slug": "robot-bounded-in-circle",
-   "title": "Robot Bounded In Circle",
+   "title": "Robot Bounded in Circle",
    "pattern": "Math & Geometry",
    "difficulty": "Medium",
    "video": "nKv2LnC_g6E",
